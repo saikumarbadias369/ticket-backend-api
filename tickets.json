@@ -1,0 +1,42 @@
+[
+  {
+    "id": 2,
+    "ticketId": 101,
+    "AccountName": "Flipcart",
+    "comments": [],
+    "issue": "PlatformAbuse",
+    "status": "Closed"
+  },
+  {
+    "id": 3,
+    "ticketId": 103,
+    "AccountName": "Romaguera-Crona",
+    "comments": [],
+    "issue": "Auto-created from API",
+    "status": "open"
+  },
+  {
+    "id": 4,
+    "ticketId": 105,
+    "AccountName": "Flipcart",
+    "comments": [],
+    "issue": "PlatformAbuse",
+    "status": "open"
+  },
+  {
+    "id": 5,
+    "ticketId": 104,
+    "AccountName": "Romaguera-Crona",
+    "comments": [],
+    "issue": "Auto-created from API",
+    "status": "open"
+  },
+  {
+    "id": 6,
+    "ticketId": 105,
+    "AccountName": "Romaguera-Crona",
+    "comments": [],
+    "issue": "Auto-created from API",
+    "status": "open"
+  }
+]
