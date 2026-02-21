@@ -8,9 +8,10 @@ const errorhandler = require("./middleware/error.middleware")
 
 const app = express();
 
+connectDB();
 app.use(express.json());
 
-connectDB();
+
 // All ticket routes
 app.use("/tickets", ticketRoutes);
 app.use("/auth",authRouter  )
@@ -18,5 +19,5 @@ app.use(errorhandler)
 const PORT= process.env.PORT || 5003;
 
 app.listen(PORT, () => {
-    console.log(`Server running on port ${PORT}`);
+    console.log(`Server running on port${PORT}`);
 });
